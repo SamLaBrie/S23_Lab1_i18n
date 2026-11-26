@@ -4,7 +4,7 @@
         <div asp-validation-summary="ModelOnly" class="text-danger"></div>
         <input asp-for="@Model.Id" class="form-control" hidden />
         <div class="form-group row">
-            <h2 class="text-info pl-3">Edit Zombie Type</h2>
+			<h2 class="text-info pl-3">Edit Zombie Type @Html.DisplayNameFor(model => model.TypeName)</h2>
             <hr />
         </div>
 
